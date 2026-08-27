@@ -1,0 +1,19 @@
+# Environment / secrets
+.env
+.env.*
+*.pem
+*.key
+
+# n8n local runtime
+.n8n/
+n8n_data/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
